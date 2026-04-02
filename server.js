@@ -76,8 +76,8 @@ app.delete('/books/:id', (req, res) => {
     // TODO: Filter the books array to remove the book with the matching id
     // Return the updated array
     const book_id = parseInt(id);
-    books = books.filter(book => book.id != book_id);
     const initialLength = books.length;
+    books = books.filter(book => book.id != book_id);
 
     if (books.length === initialLength) {
         return res.status(404).json({error: 'Book not found'});
@@ -86,7 +86,7 @@ app.delete('/books/:id', (req, res) => {
     res.json(books);
 });
 
-app.get('/books/views', (req, res) => {
+app.get('/books/view', (req, res) => {
     res.render('books', {books: books});
 });
 
