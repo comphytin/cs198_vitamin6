@@ -1,0 +1,9 @@
+How to kill a port:
+kill -9 $(lsof -t -i:<PORT>) 
+
+HTTP REQUEST METHOD:
+What is HTTP?
+The Hypertext Transfer Protocol (HTTP) is designed to enable communications between clients and servers.
+
+GET is used to request data from a specified resource.
+POST is used to send data to a server to create/update a resource
